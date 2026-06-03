@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm create *)",
+      "PowerShell(npx --yes create-vite@latest . --template react-ts 2>&1 | Out-String)",
+      "PowerShell(npx --yes create-vite@latest --help 2>&1 | Out-String)",
+      "PowerShell(Copy-Item *)",
+      "PowerShell(npx --yes create-vite@latest . --template react-ts --overwrite --no-interactive 2>&1 | Out-String)",
+      "PowerShell(New-Item *)",
+      "PowerShell(npm install *)",
+      "PowerShell(npx tailwindcss init -p 2>&1 | Out-String)",
+      "PowerShell(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"main.tsx HTTP %{http_code}\\\\n\" \"http://localhost:5173/src/main.tsx\")",
+      "Bash(curl -s -o /dev/null -w \"App.tsx HTTP %{http_code}\\\\n\" \"http://localhost:5173/src/app/App.tsx\")",
+      "Bash(curl -s -o /dev/null -w \"router.tsx HTTP %{http_code}\\\\n\" \"http://localhost:5173/src/app/router.tsx\")",
+      "Bash(curl -s -o /dev/null -w \"UsersPage HTTP %{http_code}\\\\n\" \"http://localhost:5173/src/features/users/UsersPage.tsx\")",
+      "Bash(curl -s -o /dev/null -w \"globals.css HTTP %{http_code}\\\\n\" \"http://localhost:5173/src/styles/globals.css\")",
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)"
+    ]
+  }
+}
